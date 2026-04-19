@@ -27,12 +27,12 @@ Aqui você manda. Seu perfil, suas regras.
 
 ## Principais recursos
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png" alt="Palette" width="20" height="20" /> Customização total (cores, fontes, efeitos, animações)
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Chart" width="20" height="20" /> Analytics em tempo real com globo 3D
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" alt="Link" width="20" height="20" /> Integração com Discord, Spotify, GitHub e mais
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="20" height="20" /> Sistema de badges e conquistas
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Note.png" alt="Music" width="20" height="20" /> Música de fundo personalizada
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" alt="Mobile" width="20" height="20" /> 100% responsivo
+- Customização total (cores, fontes, efeitos, animações)
+- Analytics em tempo real com globo 3D
+- Integração com Discord, Spotify, GitHub e mais
+- Sistema de badges e conquistas
+- Música de fundo personalizada
+- 100% responsivo
 
 ---
 
